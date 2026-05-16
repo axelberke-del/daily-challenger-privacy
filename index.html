@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Daily Challenger</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.7;
+      padding: 0;
+    }
+    header {
+      background: #111;
+      border-bottom: 2px solid #FF7A00;
+      padding: 32px 24px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #FF7A00;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+    header p {
+      color: #888;
+      margin-top: 6px;
+      font-size: 14px;
+    }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+    .lang-toggle {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      margin-bottom: 36px;
+    }
+    .lang-toggle button {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      color: #aaa;
+      padding: 8px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+    .lang-toggle button.active {
+      background: #FF7A00;
+      border-color: #FF7A00;
+      color: #fff;
+      font-weight: 700;
+    }
+    .content { display: none; }
+    .content.active { display: block; }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #FF7A00;
+      margin: 32px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #222;
+    }
+    h2:first-child { margin-top: 0; }
+    p { margin-bottom: 14px; color: #ccc; font-size: 15px; }
+    ul { margin: 0 0 14px 20px; }
+    ul li { color: #ccc; font-size: 15px; margin-bottom: 6px; }
+    .badge {
+      display: inline-block;
+      background: #1a2a1a;
+      border: 1px solid #4EA72E;
+      color: #4EA72E;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #444;
+      font-size: 13px;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Daily Challenger</h1>
+  <p>Privacy Policy / Datenschutzerklärung</p>
+</header>
+
+<main>
+  <div class="lang-toggle">
+    <button class="active" onclick="setLang('en')">🇬🇧 English</button>
+    <button onclick="setLang('de')">🇩🇪 Deutsch</button>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="content active" id="content-en">
+    <div class="badge">✓ No data collection · No tracking · No ads</div>
+
+    <h2>1. Overview</h2>
+    <p>Daily Challenger ("the App") is a personal fitness planning application developed by Axel Berke. This Privacy Policy explains how the App handles your data. We are committed to protecting your privacy.</p>
+
+    <h2>2. Data We Collect</h2>
+    <p>Daily Challenger does <strong>not</strong> collect, store, or transmit any personal data to external servers. All data you enter in the App – including training plans, exercise preferences, and settings – is stored exclusively on your device using local storage (AsyncStorage).</p>
+    <p>We do not collect:</p>
+    <ul>
+      <li>Personal information (name, email, address)</li>
+      <li>Location data</li>
+      <li>Health or fitness data</li>
+      <li>Usage analytics or crash reports</li>
+      <li>Device identifiers</li>
+    </ul>
+
+    <h2>3. Data Storage</h2>
+    <p>All app data is stored locally on your device. No data is transmitted to or stored on any external server. Uninstalling the App will permanently delete all locally stored data.</p>
+
+    <h2>4. Push Notifications</h2>
+    <p>The App may request permission to send local push notifications as daily training reminders. These notifications are generated locally on your device and do not involve any external server communication. You can enable or disable notifications at any time in the App settings or your device settings.</p>
+
+    <h2>5. Third-Party Services</h2>
+    <p>Daily Challenger does not integrate any third-party analytics, advertising, or tracking services. No data is shared with third parties.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The App does not knowingly collect any data from children under the age of 13. Since no personal data is collected at all, the App is safe for all ages.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated effective date. Continued use of the App constitutes acceptance of the updated policy.</p>
+
+    <h2>8. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+    <p><strong>Axel Berke</strong><br />
+    GitHub: <a href="https://github.com/axelberke-del" style="color:#FF7A00;">github.com/axelberke-del</a></p>
+
+    <p style="margin-top:32px;color:#555;font-size:13px;">Last updated: May 2026</p>
+  </div>
+
+  <!-- DEUTSCH -->
+  <div class="content" id="content-de">
+    <div class="badge">✓ Keine Datenerhebung · Kein Tracking · Keine Werbung</div>
+
+    <h2>1. Überblick</h2>
+    <p>Daily Challenger („die App") ist eine persönliche Fitnessplanungs-App, entwickelt von Axel Berke. Diese Datenschutzerklärung erläutert, wie die App mit deinen Daten umgeht. Der Schutz deiner Privatsphäre ist uns wichtig.</p>
+
+    <h2>2. Erhobene Daten</h2>
+    <p>Daily Challenger erhebt, speichert oder überträgt <strong>keine</strong> personenbezogenen Daten an externe Server. Alle Daten, die du in der App eingibst – einschließlich Trainingspläne, Übungseinstellungen und App-Einstellungen – werden ausschließlich lokal auf deinem Gerät gespeichert (AsyncStorage).</p>
+    <p>Wir erheben keine:</p>
+    <ul>
+      <li>Persönliche Informationen (Name, E-Mail, Adresse)</li>
+      <li>Standortdaten</li>
+      <li>Gesundheits- oder Fitnessdaten</li>
+      <li>Nutzungsanalysen oder Absturzberichte</li>
+      <li>Gerätekennungen</li>
+    </ul>
+
+    <h2>3. Datenspeicherung</h2>
+    <p>Alle App-Daten werden lokal auf deinem Gerät gespeichert. Es werden keine Daten an externe Server übertragen oder dort gespeichert. Durch das Deinstallieren der App werden alle lokal gespeicherten Daten dauerhaft gelöscht.</p>
+
+    <h2>4. Push-Benachrichtigungen</h2>
+    <p>Die App kann um Erlaubnis bitten, lokale Push-Benachrichtigungen als tägliche Trainingserinnerungen zu senden. Diese Benachrichtigungen werden lokal auf deinem Gerät generiert und erfordern keine externe Serverkommunikation. Du kannst Benachrichtigungen jederzeit in den App-Einstellungen oder den Geräteeinstellungen aktivieren oder deaktivieren.</p>
+
+    <h2>5. Drittanbieter-Dienste</h2>
+    <p>Daily Challenger integriert keine Analyse-, Werbe- oder Tracking-Dienste von Drittanbietern. Es werden keine Daten an Dritte weitergegeben.</p>
+
+    <h2>6. Datenschutz für Kinder</h2>
+    <p>Die App erhebt wissentlich keine Daten von Kindern unter 13 Jahren. Da generell keine personenbezogenen Daten erhoben werden, ist die App für alle Altersgruppen geeignet.</p>
+
+    <h2>7. Änderungen dieser Richtlinie</h2>
+    <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit einem aktualisierten Datum veröffentlicht. Die weitere Nutzung der App gilt als Zustimmung zur aktualisierten Richtlinie.</p>
+
+    <h2>8. Kontakt</h2>
+    <p>Bei Fragen zu dieser Datenschutzerklärung kontaktiere uns bitte unter:</p>
+    <p><strong>Axel Berke</strong><br />
+    GitHub: <a href="https://github.com/axelberke-del" style="color:#FF7A00;">github.com/axelberke-del</a></p>
+
+    <p style="margin-top:32px;color:#555;font-size:13px;">Zuletzt aktualisiert: Mai 2026</p>
+  </div>
+</main>
+
+<footer>
+  Daily Challenger · Privacy Policy · © 2026 Axel Berke
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-toggle button').forEach(btn => btn.classList.remove('active'));
+    document.getElementById('content-' + lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
